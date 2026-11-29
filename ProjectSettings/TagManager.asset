@@ -5,11 +5,12 @@ TagManager:
   serializedVersion: 3
   tags:
   - Suelo
+  - Enemigo
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Suelo
   - Water
   - UI
   - 
